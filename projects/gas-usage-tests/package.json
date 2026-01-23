@@ -10,7 +10,7 @@
     "build": "truffle compile --all && typechain --target ethers-v5 'build/contracts/*.json' && tsc -skipLibCheck"
   },
   "dependencies": {
-    "@openzeppelin/contracts-upgradeable": "3.4.0",
+    "@openzeppelin/contracts-upgradeable": "5.4.0",
     "@rarible/exchange-v2": "^0.8.4",
     "@rarible/royalties-registry": "^0.8.4",
     "@rarible/tokens": "^0.8.4",
