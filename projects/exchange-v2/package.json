@@ -18,7 +18,7 @@
     "compile-hardhat": "hardhat compile"
   },
   "dependencies": {
-    "@openzeppelin/contracts-upgradeable": "3.4.0",
+    "@openzeppelin/contracts-upgradeable": "4.9.6",
     "@rarible/exchange-interfaces": "^0.8.4",
     "@rarible/lib-asset": "^0.8.4",
     "@rarible/lib-part": "^0.8.4",

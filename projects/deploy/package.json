@@ -19,7 +19,7 @@
     "url": "git+https://github.com/rariblecom/protocol-contracts.git"
   },
   "dependencies": {
-    "@openzeppelin/contracts-upgradeable": "3.4.0",
+    "@openzeppelin/contracts-upgradeable": "4.9.6",
     "@rarible/exchange-v2": "^0.8.4",
     "@rarible/royalties-registry": "^0.8.4",
     "@rarible/test": "^0.8.4",
